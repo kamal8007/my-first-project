@@ -28,3 +28,12 @@ print("Subtraction:", num1 - num2)
 print("Multiplication:", num1 * num2)
 
 print("Division:", num1 / num2)
+age = int(input("How old are you? "))
+
+if age >= 18:
+
+    print("You are an adult.")
+
+else:
+
+    print("You are under 18.")
